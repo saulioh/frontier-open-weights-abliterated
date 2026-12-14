@@ -1,7 +1,7 @@
 # Modeles frontiere open-weights — variantes abliterated / uncensored
 
 Index verifie des variantes **abliterated** (direction de refus supprimee) et **uncensored** des
-memes familles que le depot [`frontier-open-weights`](https://github.com/) : Ergo, GLM-5.3,
+memes familles que le depot [`frontier-open-weights`](https://github.com/saulioh/frontier-open-weights) : Ergo, GLM-5.3,
 GLM-5.3-Flash, DeepSeek-V4.1-Flash, Qwen4-35B, Qwen3.8-Flash-Next, Inkling 2 Mini, Inkling 2 Small.
 
 > **Ce depot ne contient aucun poids.** Il ne fait qu'indexer des depots Hugging Face tiers.
