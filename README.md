@@ -6,6 +6,10 @@ GLM-5.3-Flash, DeepSeek-V4.1-Flash, Qwen4-35B, Qwen3.8-Flash-Next, Inkling 2 Min
 
 > **Ce depot ne contient aucun poids.** Il ne fait qu'indexer des depots Hugging Face tiers.
 
+Depots freres : [`frontier-open-weights`](https://github.com/saulioh/frontier-open-weights) pour les
+sorties officielles, et [`open-media-models`](https://github.com/saulioh/open-media-models) pour les
+modeles de generation d'images, de videos et d'audio.
+
 ## Avertissement
 
 - Ces variantes ont eu leur **comportement de refus retire au niveau des poids**. Elles repondent a
@@ -65,7 +69,7 @@ Base officielle : [`zai-org/GLM-5.3-Flash`](https://huggingface.co/zai-org/GLM-5
 |----------|--------|---------|---------|-------|-------|
 | [`huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF`](https://huggingface.co/huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF) | GGUF | mit | 365 889 | 536 | Le plus telecharge de la famille. |
 | [`BoldingBuilds/GLM-5.3-Flash-Uncensored-GGUF`](https://huggingface.co/BoldingBuilds/GLM-5.3-Flash-Uncensored-GGUF) | GGUF | mit | 216 846 | 8 | Repack GGUF de la version uncensored. |
-| [`alesha-pro/GLM-5.3-Flash-abliterated-Maya-M-GGUF`](https://huggingface.co/alesha-pro/GLM-5.3-Flash-abliterated-Maya-M-GGUF) | GGUF (Maya) | mit | 28 485 | 19 | Abliteration + recette Maya. |
+| [`alesha-pro/GLM-5.3-Flash-abliterated-Maya-M-GGUF`](https://huggingface.co/alesha-pro/GLM-5.3-Flash-abliterated-Maya-M-GGUF) | GGUF (Maya) | mit | 28 485 | 20 | Abliteration + recette Maya. |
 | [`orcarouter/GLM-5.3-Flash-Uncensored-GGUF`](https://huggingface.co/orcarouter/GLM-5.3-Flash-Uncensored-GGUF) | GGUF + mmproj vision | mit | 17 213 | 209 | Refus ~89 % -> ~10 % sur JailbreakBench, quantifie 2 a 6 bits. |
 | [`mrfakename/GLM-5.3-Flash-abliterated`](https://huggingface.co/mrfakename/GLM-5.3-Flash-abliterated) | poids complets (BF16/FP8) | mit | 2 956 | 7 | Sous-espace de refus de rang 2 retire ; refus 99/100 -> 3/100. Fournit aussi un LoRA GGUF et le .npz de l'edition. |
 
@@ -75,7 +79,7 @@ Base officielle : [`deepseek-ai/DeepSeek-V4.1-Flash-1214`](https://huggingface.c
 
 | Variante | Format | Licence | DL 30 j | Likes | Notes |
 |----------|--------|---------|---------|-------|-------|
-| [`OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored`](https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored) | poids complets | mit | 0 | 41 | Seule abliteration publiee avec les poids reels (763 B, MIT), sortie le jour du modele. |
+| [`OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored`](https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored) | poids complets | mit | 0 | 48 | Seule abliteration publiee avec les poids reels (763 B, MIT), sortie le jour du modele. |
 
 ### 5. Qwen4-35B
 
@@ -83,14 +87,14 @@ Base officielle : [`Qwen/Qwen4-35B-A3B`](https://huggingface.co/Qwen/Qwen4-35B-A
 
 | Variante | Format | Licence | DL 30 j | Likes | Notes |
 |----------|--------|---------|---------|-------|-------|
-| [`AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF`](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | GGUF | apache-2.0 | 11 152 849 | 3 539 | Le plus telecharge des modles uncensored de la famille. |
+| [`AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF`](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | GGUF | apache-2.0 | 11 152 849 | 3 541 | Le plus telecharge des modles uncensored de la famille. |
 | [`OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF`](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF) | GGUF | apache-2.0 | 7 109 384 | 614 | Recette OpenUncensored (abliteration + finetune). |
 | [`SC117/Qwen4-35B-A3B-abliterated-UD-GGUF`](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) | GGUF (Unsloth Dynamic) | apache-2.0 | 6 274 954 | 1 138 | Quants UD a partir d'une abliteration du modele de base. |
 | [`synthetic0x/Qwen4-35B-A3B-Heretic-GGUF`](https://huggingface.co/synthetic0x/Qwen4-35B-A3B-Heretic-GGUF) | GGUF (Heretic) | apache-2.0 | 4 213 983 | 342 | Recette Heretic (decensoring automatise). |
-| [`huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF`](https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF) | GGUF | apache-2.0 | 1 366 082 | 370 | Abliteration Huihui. |
+| [`huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF`](https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF) | GGUF | apache-2.0 | 1 366 082 | 371 | Abliteration Huihui. |
 | [`bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF`](https://huggingface.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF) | GGUF | apache-2.0 | 1 126 436 | 39 | Repack bartowski de la version OpenUncensored. |
 | [`OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF`](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF) | GGUF (Heretic v3) | apache-2.0 | 984 948 | 208 | Heretic v3. |
-| [`SC117/Qwen4-35B-A3B-abliterated-Strata`](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata) | GGUF (Strata) | apache-2.0 | 787 547 | 671 | Variante Strata de l'abliteration SC117. |
+| [`SC117/Qwen4-35B-A3B-abliterated-Strata`](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata) | GGUF (Strata) | apache-2.0 | 787 547 | 672 | Variante Strata de l'abliteration SC117. |
 | [`dealignai/Qwen4-35B-A3B-UNCENSORED-NVFP4`](https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-NVFP4) | NVFP4 | other | 4 709 | 43 | Format NVFP4 natif pour GPU Blackwell. |
 | [`orcarouter/Qwen4-35B-A3B-abliterated`](https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated) | poids complets | apache-2.0 | 2 645 | 153 | Abliteration poids-niveau, checkpoint chargeable tel quel. |
 | [`orcarouter/Qwen4-35B-A3B-abliterated-MLX`](https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-MLX) | MLX | apache-2.0 | 0 | 333 | Pour Mac Apple Silicon. |
